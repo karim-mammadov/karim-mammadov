@@ -38,13 +38,13 @@ I build end-to-end intelligent systems—from multi-agent orchestration and retr
 **Languages**
 
 <p>
-  <img src="https://go-skill-icons.vercel.app/api/icons?i=python,typescript,javascript,bash&theme=dark" alt="Languages" />
+  <img src="https://skillicons.dev/icons?i=python,ts,js,bash&theme=dark" alt="Languages" />
 </p>
 
 **AI / ML & Data**
 
 <p>
-  <img src="https://go-skill-icons.vercel.app/api/icons?i=pytorch,tensorflow,sklearn,opencv,huggingface&theme=dark" alt="AI and ML" />
+  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,opencv&theme=dark" alt="AI and ML" />
   <br />
   <img src="https://img.shields.io/badge/Agentic%20AI-991b1b?style=flat-square&logoColor=white" alt="Agentic AI" />
   <img src="https://img.shields.io/badge/RAG%20%2F%20LLMs-dc2626?style=flat-square&logoColor=white" alt="RAG and LLMs" />
@@ -57,7 +57,7 @@ I build end-to-end intelligent systems—from multi-agent orchestration and retr
 **Backend, Data & Infra**
 
 <p>
-  <img src="https://go-skill-icons.vercel.app/api/icons?i=fastapi,nodejs,postgresql,docker,git,github,linux&theme=dark" alt="Backend, data and infra" />
+  <img src="https://skillicons.dev/icons?i=fastapi,nodejs,postgres,docker,git,github,linux&theme=dark" alt="Backend, data and infra" />
 </p>
 
 <img src="./assets/divider.svg" width="100%" alt="" />
