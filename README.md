@@ -1,76 +1,117 @@
-<div align="center">
-
-<h1 align="center"><img src="./bannerr.svg" alt="Hi , I'm Karim" /></h1>
-
-
-<h3 align="center">📊 About Me</h3>
-
 <p align="center">
-A Data Scientist who leverages advanced analytical and statistical techniques to uncover actionable insights from complex datasets. Skilled in building predictive models and applying machine learning to solve real-world problems. A specialist actively involved in driving data-driven decisions that optimize business outcomes and innovation.
-</p>
-
----
-
-<h3 align="center">🚀 AI Developer | 🧠 Machine Learning Enthusiast | 🇦🇿 From Azerbaijan</h3>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=karim-mammadov&label=Profile%20Views&color=0e75b6&style=flat" alt="karim-mammadov" />
-</p>
-
----
-
-| 💡 Field | 💬 Description |
-| -------- | --------------- |
-| ![🔧 Work](https://img.shields.io/badge/-Work-00bcd4?style=for-the-badge&logo=github) | **Data Science Projects: Predictive Modeling, Machine Learning and AI-Driven Analytics** |
-| ![💻 Learning](https://img.shields.io/badge/-Learning-673ab7?style=for-the-badge&logo=python&logoColor=white) | **AI Engineering, Machine Learning and Deep Learning** |
-| ![🛠 Help](https://img.shields.io/badge/-Help-f44336?style=for-the-badge&logo=opsgenie&logoColor=white) | **Model Training & Optimization** |
-| ![❓ Ask](https://img.shields.io/badge/-Ask-4caf50?style=for-the-badge&logo=stackoverflow&logoColor=white) | **AI/ML, Data Science or Python Programming** |
-| ![📧 Email](https://img.shields.io/badge/-Email-607d8b?style=for-the-badge&logo=gmail&logoColor=white) | **[karim.mamedov@outlook.com](mailto:karim.mamedov@outlook.com)** |
-
-
----
-
-<h3 align="center">📫 Connect with me:</h3>
-<p align="center">
-  <!-- LinkedIn -->
-  <a href="https://www.linkedin.com/in/karim-mamedov/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?logo=linkedin&logoColor=white" />
-  </a>
-  
-  <!-- Kaggle -->
-  <a href="https://www.kaggle.com/karimmammadov1" target="_blank">
-    <img src="https://img.shields.io/badge/Kaggle-20BEFF?logo=kaggle&logoColor=white" />
-  </a>
-  
-  <!-- Hugging Face -->
-  <a href="https://huggingface.co/mammadovkarimN1" target="_blank">
-    <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?logo=huggingface&logoColor=black" />
-  </a>
-  
-  <!-- Instagram -->
-  <a href="https://www.instagram.com/mamedoov.k/" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?logo=instagram&logoColor=white" />
-  </a>
-  
-  <!-- Email -->
-  <a href="mailto:karimmammadov.ai@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white" />
-  </a>
+  <img src="./assets/banner.svg" width="100%" alt="Karim Mammadov — AI Engineer and Data Scientist" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=karim-mammadov&show_icons=true&theme=radical" alt="Karim's GitHub stats" />
+  <a href="https://www.linkedin.com/in/karim-mamedov/"><img src="https://img.shields.io/badge/LinkedIn-Connect-dc2626?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0d0406" alt="LinkedIn" /></a>
+  <a href="mailto:kerim.mammadov@ferrumcapital.az"><img src="https://img.shields.io/badge/Email-kerim.mammadov%40ferrumcapital.az-991b1b?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0d0406" alt="Email" /></a>
+  <a href="https://github.com/karim-mammadov"><img src="https://img.shields.io/badge/GitHub-karim--mammadov-ef4444?style=for-the-badge&logo=github&logoColor=white&labelColor=0d0406" alt="GitHub" /></a>
+  <a href="https://github.com/karim-mammadov/karim-mammadov/blob/main/CV_Mammadov_Karim.pdf"><img src="https://img.shields.io/badge/Resume-Download%20CV-4c0d14?style=for-the-badge&logo=readthedocs&logoColor=fca5a5&labelColor=0d0406" alt="Download CV" /></a>
 </p>
 
----
+<img src="./assets/divider.svg" width="100%" alt="" />
 
+## 🧑‍💻 About
 
-📄 ** You can download my CV here to get a closer look. ** 
+```python
+class KarimMammadov:
+    role     = ["AI Engineer", "Data Scientist"]
+    company  = "Ferrum Capital"
+    location = "Baku, Azerbaijan 🇦🇿"
+    focus    = ["Agentic AI", "MLOps", "LLM Systems", "RAG", "NLP", "Computer Vision"]
 
-[⬇️ Download CV](https://github.com/karim-mammadov/karim-mammadov/blob/main/CV_Mammadov_Karim.pdf)
+    def current_work(self):
+        return "Designing and shipping agentic AI workflows, RAG pipelines, and production ML systems."
+```
 
+I build end-to-end intelligent systems—from multi-agent orchestration and retrieval-augmented generation to predictive modeling, NLP, and computer vision. I focus on bridging research and production: clean FastAPI services, PostgreSQL data pipelines, reliable MLOps, and measurable model performance.
 
----
+- 🔭 Building **Agentic AI, MLOps & LLM systems** as a Junior AI Engineer at **Ferrum Capital**
+- 🧠 Focused on **multi-agent architectures**, **RAG**, and **applied NLP / Computer Vision**
+- ⚙️ Engineering automated data pipelines, scrapers, and database sync engines
+- 💬 Ask me about **Agentic AI, RAG, LLM pipelines, MLOps, or Python**
 
+<img src="./assets/divider.svg" width="100%" alt="" />
 
-</div>
+## 🛠️ Tech Stack
+
+**Languages**
+
+<p>
+  <img src="https://go-skill-icons.vercel.app/api/icons?i=python,typescript,javascript,bash&theme=dark" alt="Languages" />
+</p>
+
+**AI / ML & Data**
+
+<p>
+  <img src="https://go-skill-icons.vercel.app/api/icons?i=pytorch,tensorflow,sklearn,opencv,huggingface&theme=dark" alt="AI and ML" />
+  <br />
+  <img src="https://img.shields.io/badge/Agentic%20AI-991b1b?style=flat-square&logoColor=white" alt="Agentic AI" />
+  <img src="https://img.shields.io/badge/RAG%20%2F%20LLMs-dc2626?style=flat-square&logoColor=white" alt="RAG and LLMs" />
+  <img src="https://img.shields.io/badge/Transformers-2a080d?style=flat-square&logo=huggingface&logoColor=fca5a5" alt="Transformers" />
+  <img src="https://img.shields.io/badge/MLOps-4c0d14?style=flat-square&logoColor=white" alt="MLOps" />
+  <img src="https://img.shields.io/badge/pandas-2a080d?style=flat-square&logo=pandas&logoColor=fca5a5" alt="pandas" />
+  <img src="https://img.shields.io/badge/NumPy-2a080d?style=flat-square&logo=numpy&logoColor=fca5a5" alt="NumPy" />
+</p>
+
+**Backend, Data & Infra**
+
+<p>
+  <img src="https://go-skill-icons.vercel.app/api/icons?i=fastapi,nodejs,postgresql,docker,git,github,linux&theme=dark" alt="Backend, data and infra" />
+</p>
+
+<img src="./assets/divider.svg" width="100%" alt="" />
+
+## 🚀 Featured Projects
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/karim-mammadov/X-Agent">🤖 X-Agent</a></h3>
+      <img src="https://img.shields.io/badge/Agentic%20AI-dc2626?style=flat-square" alt="Agentic AI" />
+      <p>Autonomous multi-step AI agent framework built in Python for task planning, tool execution, and reasoning workflows.</p>
+      <img src="https://img.shields.io/badge/Python-2a080d?style=flat-square&logo=python&logoColor=fca5a5" alt="Python" />
+      <img src="https://img.shields.io/badge/LLMs-991b1b?style=flat-square" alt="LLMs" />
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/karim-mammadov/AI_RAG">📚 AI_RAG</a></h3>
+      <img src="https://img.shields.io/badge/RAG%20Pipeline-dc2626?style=flat-square" alt="RAG Pipeline" />
+      <p>Retrieval-Augmented Generation system for grounded document Q&amp;A, semantic chunking, and vector similarity search.</p>
+      <img src="https://img.shields.io/badge/Python-2a080d?style=flat-square&logo=python&logoColor=fca5a5" alt="Python" />
+      <img src="https://img.shields.io/badge/Embeddings-991b1b?style=flat-square" alt="Embeddings" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/karim-mammadov/xauusd-agents">📈 xauusd-agents</a></h3>
+      <img src="https://img.shields.io/badge/Multi--Agent-dc2626?style=flat-square" alt="Multi-Agent" />
+      <p>Multi-agent analytical system for XAU/USD market analysis, combining specialized AI agents and quantitative signals.</p>
+      <img src="https://img.shields.io/badge/Python-2a080d?style=flat-square&logo=python&logoColor=fca5a5" alt="Python" />
+      <img src="https://img.shields.io/badge/Agents-991b1b?style=flat-square" alt="Agents" />
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/karim-mammadov/telegram_scraper">🗄️ Telegram Scraper &amp; DB Sync</a></h3>
+      <img src="https://img.shields.io/badge/Data%20Pipeline-dc2626?style=flat-square" alt="Data Pipeline" />
+      <p>Automated Telegram channel scraper and PostgreSQL database synchronization engine for structured real-time ingestion.</p>
+      <img src="https://img.shields.io/badge/Python-2a080d?style=flat-square&logo=python&logoColor=fca5a5" alt="Python" />
+      <img src="https://img.shields.io/badge/PostgreSQL-991b1b?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+    </td>
+  </tr>
+</table>
+
+| Project | Focus | Stack |
+|---|---|---|
+| [👁️ **Computer Vision Projects**](https://github.com/karim-mammadov/Computer_Vision_My_Projects) | Applied computer vision notebooks and image recognition pipelines | Python, OpenCV, PyTorch |
+| [📝 **NLP Projects**](https://github.com/karim-mammadov/NLP_My_Projects) | Natural language processing, text classification, and transformer experiments | Python, Hugging Face, Transformers |
+| [📊 **Machine Learning Projects**](https://github.com/karim-mammadov/Machine_Learning_My_Projects) | End-to-end predictive modeling, feature engineering, and evaluation | Python, scikit-learn, pandas |
+
+<img src="./assets/divider.svg" width="100%" alt="" />
+
+<p align="center"><i>"Turning complex data and autonomous agents into reliable production systems."</i></p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/karim-mamedov/">LinkedIn</a> ·
+  <a href="https://github.com/karim-mammadov">GitHub</a> ·
+  <a href="mailto:kerim.mammadov@ferrumcapital.az">Email</a> ·
+  <a href="https://github.com/karim-mammadov/karim-mammadov/blob/main/CV_Mammadov_Karim.pdf">CV</a>
+</p>
